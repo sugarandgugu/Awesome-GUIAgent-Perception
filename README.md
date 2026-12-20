@@ -31,3 +31,4 @@ Awesome GUI Agent: a curated list of GUI Agent
 | Mobile-Agent-E: Self-Evolving Mobile Assistant for Complex Tasks (2025-1) | <img width="1002" alt="image" src="figures/mobileagente.png" > | [Github](https://github.com/X-PLUG/MobileAgent/tree/main/Mobile-Agent-E) <br/> [Paper](https://arxiv.org/abs/2501.11733) |
 | InfiGUIAgent: A Multimodal Generalist GUI Agent with Native Reasoning and Reflection (2025-1) | <img width="1002" alt="image" src="figures/infiagent.png" > | [Github](https://github.com/Reallm-Labs/InfiGUIAgent) <br/> [Paper](https://arxiv.org/abs/2501.04575) |
 | OS-Genesis: Automating GUI Agent Trajectory Construction via  Reverse Task Synthesis (2024-12) | <img width="1002" alt="image" src="figures/osgenesis.png" > | [Github](https://github.com/OS-Copilot/OS-Genesis) <br/> [Paper](https://arxiv.org/abs/2412.19723) |
+| ReMynd | Local photographic memory for your Mac and your AI agents. | [remyndai.com](https://remyndai.com) |
